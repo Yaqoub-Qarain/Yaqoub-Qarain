@@ -28,13 +28,12 @@ class YaqoubQarain:
     experience = "3+ years building AI-powered systems"
     current    = "Head of Technical Support & Digital Fabrication @ Amman Arab University"
     education  = "B.Sc. Artificial Intelligence & Robotics — Balqa Applied University"
-    languages  = {"Arabic": "Native", "English": "Professional"}
 
     def summary(self):
         return """
-        Python & Java developer specialized in deploying ML models via FastAPI & Docker,
+        Python & Java developer specialized in building and deploying ML models,
         integrating LLMs, building RAG pipelines, and bridging AI backend logic
-        with desktop UIs using PySide6. Also building Android and Flutter apps.
+        with desktop UIs. Also building Android and Flutter apps.
         """
 ```
 

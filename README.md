@@ -12,7 +12,7 @@
 ### AI Engineer · Python & Java · Amman, Jordan 🇯🇴
 
 [![GitHub followers](https://img.shields.io/github/followers/Yaqoub-Qarain?style=for-the-badge&color=0d1117&labelColor=161b22&logo=github)](https://github.com/Yaqoub-Qarain)
-[![Email](https://img.shields.io/badge/Email-Yaqoub.y.q%40email.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22)](mailto:Yaqoub.y.q@email.com)
+[![Email](https://img.shields.io/badge/Email-Yaqoub.y.q%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22)](mailto:Yaqoub.y.q@gmail.com)
 [![Location](https://img.shields.io/badge/Amman-Jordan-0d1117?style=for-the-badge&logo=googlemaps&logoColor=4285F4&labelColor=161b22)](https://maps.google.com/?q=Amman,Jordan)
 
 </div>

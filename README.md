@@ -157,6 +157,6 @@ Built and deployed ML-powered robots for 500+ students.
 
 <div align="center">
 
-*"On the way to become POLYMATH PROGRAMMER."*
+*"On the way to become a POLYMATH PROGRAMMER."*
 
 </div>
